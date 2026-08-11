@@ -1,0 +1,13 @@
+{
+  "name": "long-short-tech-tilt",
+  "value": 2500000,
+  "weights": {
+    "NVDA": 0.30,
+    "MSFT": 0.25,
+    "AAPL": 0.20,
+    "JPM": 0.15,
+    "GLD": 0.15,
+    "TLT": 0.10,
+    "XOM": -0.15
+  }
+}
